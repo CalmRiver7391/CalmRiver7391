@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Calm River 👋
 
-<!--
-**CalmRiver7391/CalmRiver7391** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I write about food menus and prices — especially Shake Shack. My guide covers the full Shake Shack menu with current prices: ShackBurgers, SmokeShack, chicken sandwiches, crinkle-cut fries, cheese fries, hand-spun shakes, concretes, and drinks, plus deals and limited-time items.
 
-Here are some ideas to get you started:
+## Shake Shack Menu Guide
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🍔 Burgers: ShackBurger, SmokeShack, Shack Stack, and 'Shroom Burger
+- 🍗 Chicken: Chicken Shack and Chicken Bites
+- 🍟 Sides: Crinkle-cut fries, cheese fries, and bacon cheese fries
+- 🥤 Shakes & Frozen Custard: Hand-spun shakes, floats, and concretes
+- 💲 Prices, nutrition notes, and new items — updated for 2026
+
+Read the full guide here: [Shake Shack Menu with Prices](https://shakeshackmenuwithprices.com/)
+
+Have a favourite Shake Shack order? Open an issue and tell me about it.
